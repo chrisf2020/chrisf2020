@@ -2,7 +2,7 @@
 
 **Computer Science Student @ Kutztown University of Pennsylvania**
 
-Systems Design · Algorithms · Full-Stack Tools
+Systems Design · Algorithms · Back End Tools
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/cf2020)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:chrisfrias2020@gmail.com)
